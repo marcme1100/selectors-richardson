@@ -1,0 +1,52 @@
+body {
+      background-color:#CED4D8 ;
+    }
+
+    de
+
+    h1 {
+      background-color:#AC6AC7 ; 
+    }
+
+
+
+    h1:hover {
+        /* Color when the h1 element is hovered over */
+        color: navy;
+    }
+
+    h2 {
+      background-color:rgb(255,165,0) ;
+    }
+
+    li {
+  color: blue;
+}
+
+    p {
+      background-color:gold; 
+    }
+
+    .first {
+  background-color: #fff;
+}
+#important {
+  border: 3px dashed #0000FF; /* #0000FF represents blue in hexadecimal */
+}
+
+div p {
+  font-size: 30px;
+}
+
+input[type="email"] {
+  background-color: #808080;
+}
+
+#important::first-letter {
+  color: lime;
+  font-size: 90px;
+}
+
+div:nth-of-type(3) p {
+  background-color: hotpink; border-color: white; border-style: solid;
+}
